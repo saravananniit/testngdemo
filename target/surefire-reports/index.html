@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-SourceLabsSuite" class="navigator-link">
+              <span class="suite-name border-passed">SourceLabsSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-SourceLabsSuite" class="navigator-link ">
+                    <span>C:\Users\demouser289\Desktop\testngprojectdemo\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-SourceLabsSuite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-SourceLabsSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-SourceLabsSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-SourceLabsSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-SourceLabsSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-SourceLabsSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">6 methods,   6 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-SourceLabsSuite" class="hide-methods passed suite-SourceLabsSuite"> (hide)</a> <!-- hide-methods passed suite-SourceLabsSuite -->
+                      <a href="#" panel-name="suite-SourceLabsSuite" class="show-methods passed suite-SourceLabsSuite"> (show)</a> <!-- show-methods passed suite-SourceLabsSuite -->
+                    </span>
+                    <div class="method-list-content passed suite-SourceLabsSuite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.AddToCartTest" class="method navigator-link" hash-for-method="addItemsToCartTest">addItemsToCartTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.CheckoutTest" class="method navigator-link" hash-for-method="checkoutTest(Jason, Huggins, 560001)">checkoutTest(Jason, Huggins, 560001)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.FinalCheckoutTest" class="method navigator-link" hash-for-method="finalCheckoutTest">finalCheckoutTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.LoginTest" class="method navigator-link" hash-for-method="givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce)">givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.LogoutTest" class="method navigator-link" hash-for-method="logoutTest">logoutTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SourceLabsSuite" title="in.stackroute.tests.ViewCartTest" class="method navigator-link" hash-for-method="viewItemsInCartTest">viewItemsInCartTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-SourceLabsSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-SourceLabsSuite" class="panel SourceLabsSuite">
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.ViewCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewItemsInCartTest">
+                  </a> <!-- viewItemsInCartTest -->
+                  <span class="method-name">viewItemsInCartTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.FinalCheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="finalCheckoutTest">
+                  </a> <!-- finalCheckoutTest -->
+                  <span class="method-name">finalCheckoutTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.LogoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="logoutTest">
+                  </a> <!-- logoutTest -->
+                  <span class="method-name">logoutTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce)">
+                  </a> <!-- givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce) -->
+                  <span class="method-name">givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite</span>
+                  <span class="parameters">(standard_user,secret_sauce)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkoutTest(Jason, Huggins, 560001)">
+                  </a> <!-- checkoutTest(Jason, Huggins, 560001) -->
+                  <span class="method-name">checkoutTest</span>
+                  <span class="parameters">(Jason,Huggins,560001)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+          <div class="suite-SourceLabsSuite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">in.stackroute.tests.AddToCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addItemsToCartTest">
+                  </a> <!-- addItemsToCartTest -->
+                  <span class="method-name">addItemsToCartTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SourceLabsSuite-class-passed -->
+        </div> <!-- panel SourceLabsSuite -->
+        <div panel-name="test-xml-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\demouser289\Desktop\testngprojectdemo\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;SourceLabsSuite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;parameter name=&quot;websiteurl&quot; value=&quot;https://www.saucedemo.com/&quot;/&gt;
+  &lt;parameter name=&quot;browser&quot; value=&quot;edge&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;in.stackroute.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;SourceLabsTest&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;in.stackroute.tests.LoginTest&quot;/&gt;
+      &lt;class name=&quot;in.stackroute.tests.AddToCartTest&quot;/&gt;
+      &lt;class name=&quot;in.stackroute.tests.ViewCartTest&quot;/&gt;
+      &lt;class name=&quot;in.stackroute.tests.CheckoutTest&quot;/&gt;
+      &lt;class name=&quot;in.stackroute.tests.FinalCheckoutTest&quot;/&gt;
+      &lt;class name=&quot;in.stackroute.tests.LogoutTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SourceLabsTest --&gt;
+&lt;/suite&gt; &lt;!-- SourceLabsSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for SourceLabsSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">SourceLabsTest (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for SourceLabsSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for SourceLabsSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_SourceLabsSuite');
+function tableData_SourceLabsSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(6);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'finalCheckoutTest')
+data.setCell(0, 2, 'in.stackroute.tests.FinalCheckoutTest')
+data.setCell(0, 3, 24422);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'checkoutTest')
+data.setCell(1, 2, 'in.stackroute.tests.CheckoutTest')
+data.setCell(1, 3, 21631);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'viewItemsInCartTest')
+data.setCell(2, 2, 'in.stackroute.tests.ViewCartTest')
+data.setCell(2, 3, 15195);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'addItemsToCartTest')
+data.setCell(3, 2, 'in.stackroute.tests.AddToCartTest')
+data.setCell(3, 3, 10410);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'logoutTest')
+data.setCell(4, 2, 'in.stackroute.tests.LogoutTest')
+data.setCell(4, 3, 8226);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite')
+data.setCell(5, 2, 'in.stackroute.tests.LoginTest')
+data.setCell(5, 3, 911);
+window.suiteTableData['SourceLabsSuite']= { tableData: data, tableDiv: 'times-div-SourceLabsSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-SourceLabsSuite">
+              </div> <!-- times-div-SourceLabsSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for SourceLabsSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="reporter-method-div">
+              <span class="reporter-method-name">givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce)</span>
+              <div class="reporter-method-output-div">
+                <span class="reporter-method-output">Login Test execution completed...</span>
+              </div> <!-- reporter-method-output-div -->
+            </div> <!-- reporter-method-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">20 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">in.stackroute.tests.ViewCartTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">cleanUpPageObject</span>
+                <br/>
+                <span class="ignored-method-name">initilizePageObject</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">in.stackroute.tests.FinalCheckoutTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">initilizePageObject</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">cleanUpPageObject</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">in.stackroute.tests.LogoutTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">cleanUpPageObject</span>
+                <br/>
+                <span class="ignored-method-name">initilizePageObject</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">in.stackroute.tests.CheckoutTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">initilizePageObject</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">cleanUpPageObject</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">in.stackroute.tests.AddToCartTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">cleanUpPageObject</span>
+                <br/>
+                <span class="ignored-method-name">tearDown</span>
+                <br/>
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">initilizePageObject</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-SourceLabsSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setUp(edge, https://www.saucedemo.com/)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-test before">
+                <span class="method-name">initilizePageObject</span>
+                <span class="method-start">4691 ms</span>
+              </div> <!-- configuration-test before -->
+              <div class="test-method">
+                <span class="method-name">givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite(standard_user, secret_sauce)</span>
+                <span class="method-start">6729 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite status=SUCCESS me...)</span>
+                <span class="method-start">7660 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.AddToCartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">addItemsToCartTest</span>
+                <span class="method-start">7669 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=addItemsToCartTest status=SUCCESS method=AddToCartTest.addItemsToCartTest()[pri:0, ...)</span>
+                <span class="method-start">18081 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.ViewCartTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">viewItemsInCartTest</span>
+                <span class="method-start">18086 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=viewItemsInCartTest status=SUCCESS method=ViewCartTest.viewItemsInCartTest()[pri:0,...)</span>
+                <span class="method-start">33289 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">checkoutTest(Jason, Huggins, 560001)</span>
+                <span class="method-start">33358 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=checkoutTest status=SUCCESS method=CheckoutTest.checkoutTest(java.lang.String,java....)</span>
+                <span class="method-start">54994 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.FinalCheckoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">finalCheckoutTest</span>
+                <span class="method-start">55003 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=finalCheckoutTest status=SUCCESS method=FinalCheckoutTest.finalCheckoutTest()[pri:0...)</span>
+                <span class="method-start">79426 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.LogoutTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">logoutTest</span>
+                <span class="method-start">79434 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureScreenShotForTestFailure([TestResult name=logoutTest status=SUCCESS method=LogoutTest.logoutTest()[pri:0, instance:in.stackro...)</span>
+                <span class="method-start">87661 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">in.stackroute.tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-test after">
+                <span class="method-name">cleanUpPageObject</span>
+                <span class="method-start">87662 ms</span>
+              </div> <!-- configuration-test after -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">89082 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

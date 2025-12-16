@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="in.stackroute.tests.AddToCartTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="addItemsToCartTest"/>
+          <include name="initilizePageObject"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.AddToCartTest -->
+      <class name="in.stackroute.base.BaseTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="initilizePageObject"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.base.BaseTest -->
+      <class name="in.stackroute.tests.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="initilizePageObject"/>
+          <include name="givenValidUsernameandPasswordUserShouldSuccessfullyLoginToWebsite"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.LoginTest -->
+      <class name="in.stackroute.tests.CheckoutTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="initilizePageObject"/>
+          <include name="checkoutTest"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.CheckoutTest -->
+      <class name="in.stackroute.tests.LogoutTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="logoutTest"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="initilizePageObject"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.LogoutTest -->
+      <class name="in.stackroute.tests.ViewCartTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="initilizePageObject"/>
+          <include name="viewItemsInCartTest"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.ViewCartTest -->
+      <class name="in.stackroute.tests.FinalCheckoutTest">
+        <methods>
+          <include name="finalCheckoutTest"/>
+          <include name="setUp"/>
+          <include name="captureScreenShotForTestFailure"/>
+          <include name="initilizePageObject"/>
+          <include name="cleanUpPageObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- in.stackroute.tests.FinalCheckoutTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
